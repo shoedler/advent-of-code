@@ -4,7 +4,6 @@ const counts = {}
 
 File
   .read(cwd() + "/input.txt").ints()
-  .map(Int)
   .each(fn (id) -> counts[id] = (counts[id] or 0) + 1)
 
 const ranked = counts.entries().order(fn (a,b) -> b[1]-a[1])
