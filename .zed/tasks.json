@@ -1,0 +1,12 @@
+// Run with alt-w (global keybinding) or "task: spawn"
+[
+  {
+    "label": "slang: watch current file",
+    "command": "deno run -A src/index.ts watch \"$ZED_FILE\"",
+    "cwd": "C:/Projects/slang/runner",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "no_focus",
+    "show_summary": false
+  }
+]
